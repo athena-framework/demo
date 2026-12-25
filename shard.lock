@@ -14,7 +14,7 @@ shards:
 
   athena-console:
     git: https://github.com/athena-framework/console.git
-    version: 0.5.0
+    version: 0.5.1
 
   athena-contracts:
     git: https://github.com/athena-framework/contracts.git
@@ -22,7 +22,7 @@ shards:
 
   athena-dependency_injection:
     git: https://github.com/athena-framework/dependency-injection.git
-    version: 0.4.6
+    version: 0.4.7
 
   athena-dotenv:
     git: https://github.com/athena-framework/dotenv.git
@@ -34,7 +34,7 @@ shards:
 
   athena-http:
     git: https://github.com/athena-framework/http.git
-    version: 0.1.1
+    version: 0.1.2
 
   athena-http_kernel:
     git: https://github.com/athena-framework/http-kernel.git
@@ -78,11 +78,11 @@ shards:
 
   jwt:
     git: https://github.com/crystal-community/jwt.git
-    version: 1.7.2
+    version: 1.8.0
 
   openssl_ext:
     git: https://github.com/spider-gazelle/openssl_ext.git
-    version: 2.8.5
+    version: 2.11.0
 
   pg:
     git: https://github.com/will/crystal-pg.git
